@@ -3,9 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f3ee">
+  <meta name="theme-color" content="#f5f6f8">
   <meta name="description" content="Bamu 的個人介紹與軟體作品集，記錄從自主手寫開發到 AI 協作與程式代理開發的學習歷程。">
   <title>Bamu｜軟體開發作品集</title>
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      const preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = savedTheme || preferredTheme;
+    } catch (_) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,7 +26,10 @@
     <nav aria-label="主導覽">
       <a href="#about">關於</a><a href="#skills">技術</a><a href="#work">作品</a><a href="#contact">聯絡</a>
     </nav>
-    <a class="header-cta" href="https://github.com/a892842486" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切換深色模式" aria-pressed="false" title="切換深色模式"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">深色</span></button>
+      <a class="header-cta" href="https://github.com/a892842486" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+    </div>
   </header>
 
   <main id="top">
@@ -60,9 +72,9 @@
 
     <section class="section work-section" id="work"><div class="wrap">
       <div class="work-head"><div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>用作品，說明<br>我如何學習。</h2></div><p class="work-intro">每個專案都是一段實作歷程。查看作品使用的技術、開發方式與實際畫面。</p></div>
-      <div class="filter-row"><span>作品一覽 <b id="project-count">8 個作品</b></span><div class="filters" role="group" aria-label="依開發方式篩選"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="手寫">自主手寫</button><button class="filter" data-filter="對話">AI 對話協作</button><button class="filter" data-filter="代理">AI 程式代理</button><button class="filter" data-filter="確認">待確認</button></div></div>
+      <div class="filter-row"><span>作品一覽 <b id="project-count">7 個作品</b></span><div class="filters" role="group" aria-label="依開發方式篩選"><button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="手寫">自主手寫</button><button class="filter" data-filter="對話">AI 對話協作</button><button class="filter" data-filter="代理">AI 程式代理</button><button class="filter" data-filter="確認">待確認</button></div></div>
       <div class="project-grid" id="project-grid"></div>
-      <p class="order-note"><span>↳</span> 列表依原始作品資料順序反向排列；新增作品列於最後。</p>
+      <p class="order-note"><span>↳</span> 依實際完成順序由新至舊排列；Reading Blog 為 Bamu Portfolio 延伸功能，不另計作品數。</p>
     </div></section>
 
     <section class="contact-section" id="contact"><div class="wrap contact-inner"><div><p class="eyebrow">04 / CONTACT</p><h2>保持聯繫，<br>一起做點有用的事。</h2><p>歡迎透過 GitHub 瀏覽原始碼與作品，或寄信與我聯絡。</p></div><div class="contact-links"><a href="mailto:a892842486@gmail.com"><span>EMAIL</span><b>a892842486@gmail.com</b><i>↗</i></a><a href="https://github.com/a892842486" target="_blank" rel="noreferrer"><span>GITHUB</span><b>github.com/a892842486</b><i>↗</i></a></div></div></section>

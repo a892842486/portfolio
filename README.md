@@ -20,4 +20,4 @@ GitHub Pages：把專案推送至 GitHub，進入 **Settings → Pages**，選�
 
 ## 資料補充
 
-目前 seeds 提供六個既有作品。富甲天下3 Web 與小星星遊戲的專案資料未出現在目前工作目錄，因此先保留卡片並標示介紹、技術、圖片與連結待補充；開發方式則依已提供的分類資訊標示為 AI 程式代理開發。
+作品展示順序依目前提供的實際完成順序排列。Reading Blog 以 Bamu Portfolio 的延伸功能呈現，不另計作品數。星星晚安與富甲天下3骰子賭場的卡片使用 `assets/images/star-game.webp` 與 `assets/images/fujia-casino.webp`；若檔案未提供，會顯示作品截圖佔位樣式。
